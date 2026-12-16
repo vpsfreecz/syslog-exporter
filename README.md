@@ -4,7 +4,7 @@ Syslog Exporter reads newline-delimited rsyslog messages from a FIFO and exposes
 Prometheus metrics on `/metrics`. It includes kernel/OOM, ZFS, container startup,
 osctld, nodectld and opt-in vpsAdmin WebUI detectors.
 
-Build with Rust 1.95.0 on Linux:
+Linux builds use Rust 1.99.1:
 
 ```sh
 cargo build --release --locked
@@ -39,8 +39,8 @@ git -c core.hooksPath="$PWD/.githooks" push origin HEAD
 ```
 
 The hook runs formatting checks, Clippy and tests, and never stages or rewrites
-files. `Cargo.lock` and `flake.lock` are committed. The flake pins nixpkgs to
-`718f670e845328e9c2cecdd832835712b2cbd065` and provides a development shell for
+files. `Cargo.lock` and `flake.lock` are committed. The flake's development
+shell pins nixpkgs to `66c57d8321982360dbdfea29dc7815778ae28b97` and supports
 `x86_64-linux` and `aarch64-linux`. Entering it does not install Git hooks.
 Run checks without an interactive shell with `nix develop -c scripts/check`.
 CI uses the pinned toolchain and the same check entry point.

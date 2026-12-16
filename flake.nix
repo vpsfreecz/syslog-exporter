@@ -1,7 +1,7 @@
 {
   description = "Syslog Exporter development environment";
 
-  inputs.nixpkgs.url = "github:NixOS/nixpkgs/718f670e845328e9c2cecdd832835712b2cbd065";
+  inputs.nixpkgs.url = "github:NixOS/nixpkgs/66c57d8321982360dbdfea29dc7815778ae28b97";
 
   outputs = { nixpkgs, ... }:
     let
